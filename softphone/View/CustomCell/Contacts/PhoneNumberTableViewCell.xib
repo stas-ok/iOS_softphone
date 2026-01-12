@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15702" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15704"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="HelveticaNeue.ttc">
+            <string>HelveticaNeue-Bold</string>
+        </array>
+        <array key="HelveticaNeueLights.ttc">
+            <string>HelveticaNeue-Light</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" id="a3i-nV-LD5" customClass="PhoneNumberTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="54"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="a3i-nV-LD5" id="bjo-c7-bse">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="54"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oQr-f7-cFO">
+                        <rect key="frame" x="247" y="0.0" width="113" height="55"/>
+                        <subviews>
+                            <button hidden="YES" opaque="NO" tag="104" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eGP-5k-AH6">
+                                <rect key="frame" x="0.0" y="0.0" width="56" height="54"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <state key="normal" image="CameraButton">
+                                    <color key="titleShadowColor" red="0.5" green="0.5" blue="0.5" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </state>
+                            </button>
+                            <view hidden="YES" tag="105" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="alO-Ae-xGa">
+                                <rect key="frame" x="56" y="0.0" width="1" height="55"/>
+                                <color key="backgroundColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="55" id="U56-PI-gHr"/>
+                                    <constraint firstAttribute="width" constant="1" id="g9G-Z3-yYD"/>
+                                </constraints>
+                            </view>
+                            <button opaque="NO" tag="103" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="csn-rg-baX">
+                                <rect key="frame" x="57" y="0.0" width="56" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="56" id="rdI-u4-QEE"/>
+                                    <constraint firstAttribute="height" constant="54" id="zVZ-KL-N2O"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <state key="normal" image="AudioCallButton">
+                                    <color key="titleShadowColor" red="0.5" green="0.5" blue="0.5" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </state>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="eGP-5k-AH6" firstAttribute="top" secondItem="alO-Ae-xGa" secondAttribute="top" id="5wb-nK-ZH9"/>
+                            <constraint firstItem="eGP-5k-AH6" firstAttribute="height" secondItem="csn-rg-baX" secondAttribute="height" id="QrU-el-GHK"/>
+                            <constraint firstItem="csn-rg-baX" firstAttribute="leading" secondItem="alO-Ae-xGa" secondAttribute="trailing" id="X5Q-O8-gTD"/>
+                            <constraint firstItem="eGP-5k-AH6" firstAttribute="leading" secondItem="oQr-f7-cFO" secondAttribute="leading" id="ad5-fZ-RMT"/>
+                            <constraint firstAttribute="bottom" secondItem="alO-Ae-xGa" secondAttribute="bottom" id="ah7-kA-pFp"/>
+                            <constraint firstItem="eGP-5k-AH6" firstAttribute="width" secondItem="csn-rg-baX" secondAttribute="width" id="cGa-cT-jPt"/>
+                            <constraint firstItem="alO-Ae-xGa" firstAttribute="leading" secondItem="eGP-5k-AH6" secondAttribute="trailing" id="ck2-tE-mDy"/>
+                            <constraint firstItem="alO-Ae-xGa" firstAttribute="top" secondItem="oQr-f7-cFO" secondAttribute="top" id="h6H-I8-Hke"/>
+                            <constraint firstAttribute="trailing" secondItem="csn-rg-baX" secondAttribute="trailing" id="hTF-8L-0v2"/>
+                        </constraints>
+                    </view>
+                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" tag="100" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="sip-номер" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eG6-Vl-6nv">
+                        <rect key="frame" x="10" y="6" width="54" height="14"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue-Light" family="Helvetica Neue" pointSize="12"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" tag="101" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="sip:kuznetcov@ats.rt.ru" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="10" translatesAutoresizingMaskIntoConstraints="NO" id="Fiu-zI-u5n">
+                        <rect key="frame" x="10" y="34" width="134" height="14"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue-Bold" family="Helvetica Neue" pointSize="12"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="eG6-Vl-6nv" firstAttribute="top" secondItem="bjo-c7-bse" secondAttribute="top" constant="6" id="8Gm-kw-orY"/>
+                    <constraint firstItem="oQr-f7-cFO" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="Fiu-zI-u5n" secondAttribute="trailing" id="9zW-pK-Hv5"/>
+                    <constraint firstAttribute="bottom" secondItem="Fiu-zI-u5n" secondAttribute="bottom" constant="6" id="GZh-CS-NMP"/>
+                    <constraint firstItem="Fiu-zI-u5n" firstAttribute="leading" secondItem="bjo-c7-bse" secondAttribute="leading" constant="10" id="VR6-be-VBo"/>
+                    <constraint firstItem="oQr-f7-cFO" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="eG6-Vl-6nv" secondAttribute="trailing" id="ayg-kE-7a4"/>
+                    <constraint firstItem="csn-rg-baX" firstAttribute="centerY" secondItem="bjo-c7-bse" secondAttribute="centerY" id="fax-g2-Gta"/>
+                    <constraint firstItem="eGP-5k-AH6" firstAttribute="centerY" secondItem="bjo-c7-bse" secondAttribute="centerY" id="jnx-AA-mkx"/>
+                    <constraint firstItem="Fiu-zI-u5n" firstAttribute="top" relation="greaterThanOrEqual" secondItem="eG6-Vl-6nv" secondAttribute="bottom" id="m1K-2J-EZL"/>
+                    <constraint firstItem="oQr-f7-cFO" firstAttribute="trailing" secondItem="bjo-c7-bse" secondAttribute="trailingMargin" id="pES-KW-Ens"/>
+                    <constraint firstItem="eG6-Vl-6nv" firstAttribute="leading" secondItem="bjo-c7-bse" secondAttribute="leading" constant="10" id="rIh-lE-0qH"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" red="0.22352941179999999" green="0.25490196079999999" blue="0.31372549020000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <connections>
+                <outlet property="audioCallButton" destination="csn-rg-baX" id="BPg-J0-T4D"/>
+                <outlet property="detailNumberLabel" destination="Fiu-zI-u5n" id="TCB-jo-4ju"/>
+                <outlet property="separatorView" destination="alO-Ae-xGa" id="DzE-wZ-f1o"/>
+                <outlet property="titleNumberLabel" destination="eG6-Vl-6nv" id="wAZ-Qw-uRo"/>
+                <outlet property="videoCallButton" destination="eGP-5k-AH6" id="M0Y-pG-L1y"/>
+            </connections>
+            <point key="canvasLocation" x="138" y="155"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="AudioCallButton" width="23.5" height="23"/>
+        <image name="CameraButton" width="23" height="18"/>
+    </resources>
+</document>

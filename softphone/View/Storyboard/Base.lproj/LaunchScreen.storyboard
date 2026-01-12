@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14313.18" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14283.14"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="3uO-kT-NwB">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="LImage" translatesAutoresizingMaskIntoConstraints="NO" id="mHF-N1-2GP">
+                                <rect key="frame" x="130.5" y="257.5" width="114" height="152"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="для бизнеса" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZFd-Ld-GYu">
+                                <rect key="frame" x="140.5" y="189" width="94" height="18.5"/>
+                                <fontDescription key="fontDescription" name="Helvetica" family="Helvetica" pointSize="16"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Телефон" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="siU-2I-xVy">
+                                <rect key="frame" x="140.5" y="163" width="94" height="26"/>
+                                <fontDescription key="fontDescription" name="Helvetica" family="Helvetica" pointSize="22"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ростелеком" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PMF-za-SFS">
+                                <rect key="frame" x="125" y="616" width="125" height="21"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="125" id="4yw-61-a89"/>
+                                    <constraint firstAttribute="height" constant="21" id="yMf-Sy-1UL"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Helvetica" family="Helvetica" pointSize="21"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" red="0.22352941179999999" green="0.25490196079999999" blue="0.31372549020000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="ZFd-Ld-GYu" firstAttribute="centerX" secondItem="3uO-kT-NwB" secondAttribute="centerX" id="7cB-rS-bVh"/>
+                            <constraint firstItem="ZFd-Ld-GYu" firstAttribute="top" secondItem="siU-2I-xVy" secondAttribute="bottom" id="7l3-2G-AgF"/>
+                            <constraint firstItem="mHF-N1-2GP" firstAttribute="centerY" secondItem="3uO-kT-NwB" secondAttribute="centerY" id="8pX-QN-jmc"/>
+                            <constraint firstItem="mHF-N1-2GP" firstAttribute="top" secondItem="ZFd-Ld-GYu" secondAttribute="bottom" constant="50" id="9BI-Pr-UI3"/>
+                            <constraint firstItem="siU-2I-xVy" firstAttribute="centerX" secondItem="3uO-kT-NwB" secondAttribute="centerX" id="9Ta-OK-1fL"/>
+                            <constraint firstItem="PMF-za-SFS" firstAttribute="centerX" secondItem="3uO-kT-NwB" secondAttribute="centerX" id="D7S-2i-Ine"/>
+                            <constraint firstItem="PMF-za-SFS" firstAttribute="top" relation="greaterThanOrEqual" secondItem="mHF-N1-2GP" secondAttribute="bottom" constant="50" id="GWe-6k-m5G"/>
+                            <constraint firstItem="mHF-N1-2GP" firstAttribute="centerX" secondItem="3uO-kT-NwB" secondAttribute="centerX" id="Oc4-jq-8Qv"/>
+                            <constraint firstItem="siU-2I-xVy" firstAttribute="top" relation="greaterThanOrEqual" secondItem="CcP-mR-tFY" secondAttribute="top" constant="30" id="Zcj-LF-qWg"/>
+                            <constraint firstItem="CcP-mR-tFY" firstAttribute="bottom" secondItem="PMF-za-SFS" secondAttribute="bottom" constant="30" id="d6t-yf-k5O"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="CcP-mR-tFY"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="52" y="374.66266866566718"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="LImage" width="114" height="152"/>
+    </resources>
+    <color key="tintColor" red="0.058722101149999997" green="0.66762441400000005" blue="0.90251988169999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+</document>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14313.18" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14283.14"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="HelveticaNeue.ttc">
+            <string>HelveticaNeue</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Contact" id="YUk-Gy-12B" customClass="ContactTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="54"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="YUk-Gy-12B" id="0NX-o1-zuj">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="53.5"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" tag="300" contentMode="left" text="Смирнов Константин Константинович" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mTO-ex-3bq">
+                        <rect key="frame" x="15" y="2" width="324" height="21"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="18"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView userInteractionEnabled="NO" tag="200" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="StatusOnline" translatesAutoresizingMaskIntoConstraints="NO" id="kwk-QU-chh">
+                        <rect key="frame" x="349" y="18" width="16" height="18"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="18" id="kWD-6N-XRf"/>
+                            <constraint firstAttribute="width" constant="16" id="wny-HW-AIM"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" tag="400" contentMode="left" verticalCompressionResistancePriority="751" text="" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TN4-NB-tfh">
+                        <rect key="frame" x="15" y="51.5" width="0.0" height="0.0"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="12"/>
+                        <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="mTO-ex-3bq" firstAttribute="leading" secondItem="0NX-o1-zuj" secondAttribute="leading" constant="15" id="H23-V2-YIb"/>
+                    <constraint firstItem="kwk-QU-chh" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="TN4-NB-tfh" secondAttribute="trailing" constant="10" id="K4H-ih-pau"/>
+                    <constraint firstAttribute="bottom" secondItem="TN4-NB-tfh" secondAttribute="bottom" priority="800" constant="2" id="R7F-g3-PiM"/>
+                    <constraint firstAttribute="trailing" secondItem="kwk-QU-chh" secondAttribute="trailing" constant="10" id="TbD-GT-ZD7"/>
+                    <constraint firstItem="TN4-NB-tfh" firstAttribute="top" relation="greaterThanOrEqual" secondItem="mTO-ex-3bq" secondAttribute="bottom" constant="1" id="Zom-CJ-dVt"/>
+                    <constraint firstItem="kwk-QU-chh" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="mTO-ex-3bq" secondAttribute="trailing" constant="10" id="ad6-Vd-3gJ"/>
+                    <constraint firstItem="kwk-QU-chh" firstAttribute="centerY" secondItem="0NX-o1-zuj" secondAttribute="centerY" id="dmt-W2-L74"/>
+                    <constraint firstItem="mTO-ex-3bq" firstAttribute="top" secondItem="0NX-o1-zuj" secondAttribute="top" constant="2" id="eKx-Za-yox"/>
+                    <constraint firstItem="TN4-NB-tfh" firstAttribute="leading" secondItem="mTO-ex-3bq" secondAttribute="leading" id="ugI-EE-GRg"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" red="0.22352941179999999" green="0.25490196079999999" blue="0.31372549020000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <connections>
+                <outlet property="detailLabel" destination="TN4-NB-tfh" id="1YG-0g-SLe"/>
+                <outlet property="fullnameLabel" destination="mTO-ex-3bq" id="ehW-m7-A4O"/>
+                <outlet property="fullnameToSuperviewTopConstraint" destination="eKx-Za-yox" id="UR1-e5-dDB"/>
+                <outlet property="statusImageView" destination="kwk-QU-chh" id="fdf-5M-Df1"/>
+            </connections>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="StatusOnline" width="16" height="18"/>
+    </resources>
+</document>

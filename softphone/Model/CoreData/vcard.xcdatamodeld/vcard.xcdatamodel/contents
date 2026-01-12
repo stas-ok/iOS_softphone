@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="13772" systemVersion="17C88" minimumToolsVersion="Automatic" sourceLanguage="Objective-C" userDefinedModelVersionIdentifier="11">
+    <entity name="AccountSIP" representedClassName="AccountSIP" syncable="YES">
+        <attribute name="avatar" optional="YES" attributeType="Binary" syncable="YES"/>
+        <attribute name="creationDate" attributeType="Date" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="displayname" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="expires" optional="YES" attributeType="Integer 16" minValueString="60" maxValueString="3600" defaultValueString="600" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="hostname" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="ice" optional="YES" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="lastUpdateAvatar" optional="YES" attributeType="Date" defaultDateTimeInterval="479336400" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="password" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="port" optional="YES" attributeType="Integer 32" minValueString="0" maxValueString="65535" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="srtp" optional="YES" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="transport" optional="YES" attributeType="String" defaultValueString="TCP" syncable="YES"/>
+        <attribute name="turn" optional="YES" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="turnHostname" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="turnPassword" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="turnUsername" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="username" optional="YES" attributeType="String" syncable="YES"/>
+    </entity>
+    <entity name="CallHistoryType" representedClassName="CallHistoryType" syncable="YES">
+        <attribute name="duration" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="latticeUri" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="show" optional="YES" attributeType="Boolean" defaultValueString="YES" usesScalarValueType="YES" syncable="YES"/>
+        <attribute name="time" optional="YES" attributeType="Date" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="uri" optional="YES" attributeType="String" syncable="YES"/>
+        <fetchedProperty name="fetchedNumber" optional="YES" syncable="YES">
+            <fetchRequest name="fetchedPropertyFetchRequest" entity="NumberType" predicateString="$FETCH_SOURCE.uri  CONTAINS[cd]  uri"/>
+        </fetchedProperty>
+    </entity>
+    <entity name="ConversationType" representedClassName="ConversationType" syncable="YES">
+        <attribute name="impp" attributeType="String" syncable="YES"/>
+        <attribute name="lastModified" attributeType="Date" usesScalarValueType="NO" syncable="YES"/>
+        <relationship name="messages" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="MessageType" inverseName="conversation" inverseEntity="MessageType" syncable="YES"/>
+    </entity>
+    <entity name="GroupType" representedClassName="GroupType" parentEntity="Vcard" syncable="YES">
+        <relationship name="participants" toMany="YES" deletionRule="Nullify" ordered="YES" destinationEntity="IndividualType" inverseName="groups" inverseEntity="IndividualType" syncable="YES"/>
+    </entity>
+    <entity name="IndividualType" representedClassName="IndividualType" parentEntity="Vcard" syncable="YES">
+        <attribute name="recordID" optional="YES" attributeType="Integer 32" usesScalarValueType="NO" syncable="YES"/>
+        <relationship name="groups" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="GroupType" inverseName="participants" inverseEntity="GroupType" syncable="YES"/>
+    </entity>
+    <entity name="MessageType" representedClassName=".MessageType" syncable="YES">
+        <attribute name="date" attributeType="Date" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="deliverStatus" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="incoming" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="isNew" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="msgID" optional="YES" attributeType="Integer 64" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="text" attributeType="String" syncable="YES"/>
+        <relationship name="conversation" maxCount="1" deletionRule="Nullify" destinationEntity="ConversationType" inverseName="messages" inverseEntity="ConversationType" syncable="YES"/>
+    </entity>
+    <entity name="NumberType" representedClassName="NumberType" syncable="YES">
+        <attribute name="favorite" optional="YES" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="index" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="schema" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="searchUri" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="update" optional="YES" attributeType="Date" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="uri" optional="YES" attributeType="String" maxValueString="454" syncable="YES"/>
+        <relationship name="contact" optional="YES" maxCount="1" deletionRule="No Action" destinationEntity="Vcard" inverseName="tels" inverseEntity="Vcard" syncable="YES"/>
+    </entity>
+    <entity name="Settings" representedClassName="Settings" syncable="YES" codeGenerationType="class">
+        <attribute name="attribute" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="titel" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="YES" attributeType="String" syncable="YES"/>
+    </entity>
+    <entity name="Vcard" representedClassName="Vcard" syncable="YES">
+        <attribute name="categories" attributeType="String" syncable="YES"/>
+        <attribute name="email" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="favorite" optional="YES" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="firstName" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="fullName" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="identifier" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="imageData" optional="YES" attributeType="Binary" syncable="YES"/>
+        <attribute name="imppUri" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="index" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="isLocal" optional="YES" attributeType="Boolean" defaultValueString="YES" usesScalarValueType="YES" syncable="YES"/>
+        <attribute name="isSync" optional="YES" attributeType="Boolean" usesScalarValueType="YES" syncable="YES"/>
+        <attribute name="kind" optional="YES" attributeType="String" defaultValueString="individual" syncable="YES"/>
+        <attribute name="lastName" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="middleName" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="organization" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="overhead" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="presence" optional="YES" attributeType="Boolean" defaultValueString="NO" usesScalarValueType="NO" syncable="YES"/>
+        <attribute name="searchName" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="thumbnailImageData" optional="YES" attributeType="Binary" syncable="YES"/>
+        <attribute name="uid" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="updateDate" optional="YES" attributeType="Date" defaultDateTimeInterval="-593594040" usesScalarValueType="NO" syncable="YES"/>
+        <relationship name="tels" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="NumberType" inverseName="contact" inverseEntity="NumberType" syncable="YES"/>
+    </entity>
+    <elements>
+        <element name="AccountSIP" positionX="7" positionY="-162" width="128" height="283"/>
+        <element name="CallHistoryType" positionX="205" positionY="-164" width="128" height="164"/>
+        <element name="ConversationType" positionX="385" positionY="-387" width="128" height="88"/>
+        <element name="GroupType" positionX="610" positionY="-31" width="128" height="58"/>
+        <element name="IndividualType" positionX="612" positionY="-162" width="128" height="75"/>
+        <element name="MessageType" positionX="214" positionY="-378" width="128" height="148"/>
+        <element name="NumberType" positionX="205" positionY="45" width="128" height="163"/>
+        <element name="Settings" positionX="-2" positionY="-387" width="128" height="88"/>
+        <element name="Vcard" positionX="405" positionY="-162" width="128" height="373"/>
+    </elements>
+</model>

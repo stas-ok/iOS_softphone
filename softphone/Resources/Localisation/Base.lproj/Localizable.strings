@@ -1,0 +1,276 @@
+/* 
+  Localizable.strings
+  softphone
+
+  Created by mikhailov on 12.11.13.
+  Copyright (c) 2013 integrit. All rights reserved.
+*/
+
+
+"CFBundleDisplayName" = "RT Phone";
+"CFBundleName" = "RT Phone";
+
+/* Svetets add */
+"NSCameraUsageDescription" = "Used to make video calls";
+"NSContactsUsageDescription" = "Used to display and make calls";
+"NSMicrophoneUsageDescription" = "Used to make audio and video calls";
+"NSPhotoLibraryUsageDescription" = "Used to set avatars";
+
+"ok" = "ок";
+"Network settings" = "Настройки сети";
+"Codec settings" = "Настройки кодека";
+"Incoming call" = "Входящий вызов";
+"Missed call" = "Пропущенный вызов";
+"Select number" = "Выберите номер" ;
+"Warning" = "Предупреждение";
+"Enter" = "Войти";
+"Authorization data" = "Авторизационные данные";
+"Domain" = "Домен:";
+"Login" = "Логин:";
+"Password" = "Пароль:";
+"Extra options" = "Дополнительные параметры";
+"Port" = "Порт:";
+"Registration period" = "Период регистрации:";
+"Transport protocol" = "Транспортный протокол:";
+"Check your network settings" = "Проверьте настройки сети";
+
+"Check authorization data" = "Проверьте авторизационные данные";
+/* Svetets  */
+
+"CallStatusCalling"  = "Вызывается";
+"CallStatusActive"   = "Разговор";
+"CallStatusBusy"     = "Отключение";
+"CallStatusFailed"   = "Не удалось дозвониться";
+"CallStatusInactive" = "Конец вызова";
+"CallStatusRinging"  = "Ожидание ответа";
+"CallStatusHold"     = "Удержание";
+"Network connection is not available." = "Сеть недоступна.";
+"Registration failure" = "Ошибка регистрации";
+"Not enough credentials for registration." = "Недостаточно данных для авторизации";
+"Authorization error. Check your account settings." = "Ошибка авторизации. Пожалуйста, проверьте правильность настроек Вашей учетной записи.";
+"Server is temporary unavailable." = "Сервер временно недоступен.";
+"User is not found." = "Пользователь не найден";
+"Request timeout. Can't get responce from server." = "Превышено время ожидания. Сервер не отвечает";
+"Network connection is not available." = "Сеть недоступна.";
+"Registration erorr." = "Ошибка регистрации.";
+"The application can't register with the SIP domain. Check your account settings." = "Приложение не может подключиться к указанному серверу. Пожалуйста, проверьте правильность настроек Вашей учетной записи.";
+"No name" = "Без имени";
+"Regsitration is restored" = "Регистрация восстановлена";
+"Incoming call from" = "Входящий вызов от";
+"Answer the call" = "Ответить";
+"Processing times";
+"Settings" = "Настройки";
+"Mail not configured" = "Почта не настроена";
+"This device is not configured for sending Email. Please configure the Mail settings in the Settings app." = "Устройство не настроено для отправки Email.";
+"Send" = "Отпр.";
+"From:" = "От:";
+"Cellular" = "Мобильный";
+"No Connection" = "Нет соединения";
+"Delivering" = "Доставляется";
+"Failed" = "Не доставлено";
+"Delete" = "Удалить";
+"Last calls" = "Последние";
+"Send message" = "Отправить сообщение";
+"Presence information" = "Смотреть статус";
+"Favourite contact" = "Избранный контакт";
+"Copy to mobile contacts" = "Копировать в телефон";
+"Save as new" = "Сохранить как новый";
+"Add to exising" = "Добавить к существующему";
+"min" = "мин";
+"sec" = "сек";
+"Registering" = "Регистрация";
+"Add number" = "Добавить номер";
+"home" = "Домашний";
+"work" = "Рабочий";
+"video" = "sip-номер";
+"sip" = "sip-номер";
+"inner" = "Внутренний номер";
+"cell" = "Мобильный";
+"voice" = "Другой";
+"Connect" = "Войти";
+"My account" = "Моя учетная запись";
+"ОбщаяАдреснаяКнига" = "Общая адресная книга";
+"ЛичнаяАдреснаяКнига" = "Личная адресная книга";
+"Домен" = "Сотрудники";
+"group" = "группа";
+"individual" = "абонент";
+"Later" = "Позже";
+"Modify" = "Изменить";
+"Verify" = "Проверить";
+"Cancel" = "Отменить";
+"My status" = "Мой статус";
+"Voice message received" = "Получено голосовое сообщение";
+"Version" = "Версия";
+"Telephone" = "«Телефон», операционная система iOS";
+"open" = "В сети";
+"online" = "В сети";
+"Online" = "В сети";
+"offline" = "Не в сети";
+"unknown" = "";
+"away" = "Нет на месте";
+"op_away" = "Нет на месте";
+"op_talking" = "Разговаривает";
+"op_alerting" = "Вызывается";
+"busy" = "Не беспокоить";
+"Input SIP URI" = "Наберите SIP URI";
+"Input Number" = "Enter number";
+"PJSIP driven" = "Программа разработана с использованием библиотеки обработки медиа данных PJSIP, 2018";
+"Call failure" = "Ошибка вызова";
+"Warning" = "Предупреждение";
+"Host not reachable. You have to be connected to Internet for making calls" = "Адрес недоступен. Для осуществления вызовов необходимо подключение к сети Интернет";
+"Accept" = "Принять";
+"SIP account is not authorized." = "Ошибка авторизации";
+"Unsupported URI scheme" = "URI схема не поддерживается";
+"The call has failed" = "Не удалось позвонить";
+"You are not allowed to make new call during active talk" = "Вы не можете совершить вызов во время текущего разговора";
+"Unknown reason" = "Причина не установлена";
+"Can't start video" = "Не удалось запустить видео";
+"The connection doesn't support video call" = "Это соединение не поддерживает возможность видео вызова";
+"Your account is used from another device." = "Под вашей учетной записью зарегистрировались с другого устройства";
+"Subcriptions Limit Reached" = "Ограничение максимального количества подписок";
+"The maximum amount of presence status subcriptions is reached" = "Достигнуто максимальное количество подписок на статусы сотрудников";
+
+// New Settings UI
+"settingsDomain" = "domain";
+"settingsLogin" = "login";
+"settingsPassword" = "password";
+"settingsPort" = "port";
+"settingsRegistrationPeriod" = "registration period";
+"settingsTransportProtocol" = "Transport protocol";
+
+// From old settings strings
+"Displayed name:" = "Название учетной записи";
+"Domain:" = "Домен:";
+"Login:" = "Логин:";
+"Password:" = "Пароль:";
+"Additional parameters" = "Дополнительные параметры";
+"Port:" = "Порт:";
+"Registration period:" = "Период регистрации:";
+"Transport protocol:" = "Транспортный протокол:";
+"Presence information:" = "Информация о присутствии:";
+"Low bit rate" = "Низкий битрейт";
+"Standard (CIF)" = "Стандартное (CIF)";
+"High bit rate" = "Высокий битрейт";
+"Message Settings" = "Настройки сообщений";
+"Music" = "Music";
+"Vibration" = "Вибрация";
+"Ringtone" = "Ringtone";
+"Incoming Calls Settings" = "Настройки входящих вызовов";
+"Report missed calls" = "Сообщения о пропущенных вызовах";
+"History" = "Журнал";
+"Clear message history" = "Очистить историю сообщений";
+"Clear call history" = "Clear call history";
+"Conversation" = "Разговор";
+"Sound" = "Звук";
+"Echo cancelation" = "Подавление эха";
+"NAT traversal" = "Преодоление NAT";
+"Use ICE" = "Использовать ICE";
+"Use STUN" = "Использовать STUN";
+"Use TURN" = "Использовать TURN";
+"Server address:" = "Адрес сервера:";
+"Username:" = "Имя пользователя:";
+"Password:" = "Пароль:";
+"SIP Authorization credentials" = "Авторизационные данные";
+"Voice mail" = "Voice mail";
+"Account" = "Учетная запись";
+"Allow calls over 3G/LTE" = "Разрешить звонки через 3G/LTE";
+"Incoming calls" = "Incoming calls";
+"Messages" = "Сообщения";
+"Video quality" = "Video quality";
+"Advanced" = "Advanced";
+"About" = "About";
+"Encoding mode" = "Параметры энкодера";
+"PJSIP driven" = "Программа разработана с использоваием библиотеки обработки медиа данных IntegrIT CrystalVu, 2014-2017";
+"Proximity sensor" = "Датчик приближения";
+"My account" = "Моя учетная запись";
+
+// Account
+"Edit" = "Редактировать";
+"Save" = "Сохранить";
+
+// About
+"Build" = "сборка";
+
+// New login view
+"Connection" = "Соединение";
+"Information about presence" = "Информация о присутстии";
+
+// welcome screen
+"welcome1" = "РТ ТЕЛЕФОН – программный телефон для пользователей услуги «Виртуальная АТС» от ПАО «Ростелеком»";
+"welcome2" = "Звони на короткие номера внутри компании, городские, мобильные и SIP-номера!";
+"welcome3" = "Используй адресную книгу – все номера будут автоматически загружены из справочников Виртуальной АТС и контактов мобильного телефона!";
+"welcome4" = "Общайся по видеосвязи и оставляй голосовые сообщения!";
+"welcome5" = "Вовремя получай уведомления и обновления, ведь приложение работает в фоновом режиме!";
+"Start" = "Начать";
+"Next" = "Далее";
+"Skip" = "Пропустить";
+
+// Messages
+"multiple new messages" = "multiple new messages";
+"single new message" = "single new message";
+"No new messages" = "No new messages";
+"multiple new messages4" = "multiple new messages";
+
+// Common settings
+"Common Settings" = "Общие настройки";
+
+// from details view
+"Groups" = "Группы";
+"Contact" = "Контакт";
+"TelNumbers" = "Номера";
+"Actions" = "Действия";
+"Contact details" = "Детали контакта";
+
+// from video settings
+"Bitrate adaptation" = "Адаптация битрейта";
+"Bitrate WLAN" = "Битрейт WLAN";
+"Bitrate 3G/4G" = "Битрейт 3G/4G";
+
+// Page titles
+"Contacts" = "Contacts";
+"Dialer" = "Dialer";
+"History" = "History";
+"Settings" = "Settings";
+
+" AudioCall" = " Audio call";
+" VideoCall" = " Video call";
+
+// History segments
+"HistoryAll" = "All";
+"HistoryIncoming" = "Inc.";
+"HistoryOutgoing" = "Out.";
+"HistoryMissed" = "Mis.";
+
+// Contacts segments
+"ContactsATS" = "ATS";
+"ContactsMobile" = "Mobile";
+"ContactsOnline" = "Online";
+
+"TalkOnHold1" = "Talk with";
+"TalkOnHold2" = "is on hold";
+
+"ClearHistoryWarning" = "All history data will be disposed. Please, confirm this operation.";
+"Confirm" = "Confirm";
+"ShowStatusInfo" = "To get other users' status info go to user's contact page and turn on \"Show Status\" option";
+"ShowMobileContacts" = "To get mobile phone contacts please \r turn on contacts acess in settings section: / RT Phone / Contacts";
+"AddToFavouritesInfo" = "To add contact to favourites go to chosen contact page and turn \"Favourite Contact\" option on.";
+"Company" = "Company";
+"MakeCallOn" = "Make call on";
+"SaveAsNewContact" = "Save as new contact";
+"ContactsInfo" = "To view, add, edit phone contacts please turn contacts access on in Settings / RT Phone / Contacts";
+"GoToSettings" = "Go to settings";
+"SettingConnection" = "Setting connection...";
+"OutgoingCall" = "Outgoing call";
+"IncorrectNumberInfo" = "Incorrect mobile phone number. Enter phone or internal number.";
+"Number" = "number";
+"InnerCall" = "inner call";
+"ChooseAction" = "Choose action";
+"Field" = "Field";
+"CannotBeEmpty" = "cannot be empty";
+
+// Contacts
+"ContactNotFound" = "Contact not found";
+
+// Missed calls
+"MissedCallFrom" = "Missed call from";
+"MissedCallAt" = "at";

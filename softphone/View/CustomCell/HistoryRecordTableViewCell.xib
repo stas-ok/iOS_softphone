@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14460.31" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14460.20"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="HelveticaNeue.ttc">
+            <string>HelveticaNeue</string>
+        </array>
+        <array key="HelveticaNeueLights.ttc">
+            <string>HelveticaNeue-Light</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" rowHeight="61" id="CbD-cZ-lsA" customClass="HistoryRecordTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="61"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="CbD-cZ-lsA" id="7Jg-Zy-YUH">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="60.5"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView userInteractionEnabled="NO" tag="100" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="OutgoingHistorySuccess" translatesAutoresizingMaskIntoConstraints="NO" id="Tuh-Tv-K8K">
+                        <rect key="frame" x="0.0" y="1.5" width="36" height="58"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="58" id="PvJ-F8-X98"/>
+                            <constraint firstAttribute="width" constant="36" id="cCf-xU-FI2"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" tag="101" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Сафронов Мстислав Валерьевич" lineBreakMode="tailTruncation" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="z8j-bz-tQq">
+                        <rect key="frame" x="36" y="10" width="267" height="20"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="17"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" tag="102" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Сегодня, 23:21 (23 мин.)" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GSr-aa-vkL">
+                        <rect key="frame" x="36" y="41.5" width="133" height="14"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue-Light" family="Helvetica Neue" pointSize="12"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button clipsSubviews="YES" tag="104" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="pj5-ui-PAs">
+                        <rect key="frame" x="323" y="-7.5" width="52" height="55"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="52" id="7kq-I8-6Yz"/>
+                            <constraint firstAttribute="height" constant="55" id="bBh-0b-Egm"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <state key="normal" backgroundImage="DetailIndicator">
+                            <color key="titleShadowColor" red="0.5" green="0.5" blue="0.5" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        </state>
+                    </button>
+                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" tag="103" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="8(912)284-24-48" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="6" translatesAutoresizingMaskIntoConstraints="NO" id="Mwm-uJ-VWu">
+                        <rect key="frame" x="277" y="41.5" width="88" height="14"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue-Light" family="Helvetica Neue" pointSize="12"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" red="0.062745098040000002" green="0.094117647060000004" blue="0.15686274510000001" alpha="0.60075984589999998" colorSpace="calibratedRGB"/>
+                <constraints>
+                    <constraint firstItem="z8j-bz-tQq" firstAttribute="leading" secondItem="Tuh-Tv-K8K" secondAttribute="trailing" id="3LQ-SK-tjf"/>
+                    <constraint firstItem="Mwm-uJ-VWu" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="GSr-aa-vkL" secondAttribute="trailing" constant="10" id="3g1-k0-EHj"/>
+                    <constraint firstItem="GSr-aa-vkL" firstAttribute="top" relation="greaterThanOrEqual" secondItem="z8j-bz-tQq" secondAttribute="bottom" constant="5" id="BWP-WN-BhQ"/>
+                    <constraint firstItem="GSr-aa-vkL" firstAttribute="leading" secondItem="z8j-bz-tQq" secondAttribute="leading" id="EBW-oS-bl3"/>
+                    <constraint firstAttribute="trailing" secondItem="Mwm-uJ-VWu" secondAttribute="trailing" constant="10" id="Gjb-No-eld"/>
+                    <constraint firstItem="z8j-bz-tQq" firstAttribute="top" secondItem="7Jg-Zy-YUH" secondAttribute="top" constant="10" id="Hgv-y2-6lR"/>
+                    <constraint firstItem="pj5-ui-PAs" firstAttribute="centerY" secondItem="z8j-bz-tQq" secondAttribute="centerY" id="SlZ-Vw-nNU"/>
+                    <constraint firstItem="Tuh-Tv-K8K" firstAttribute="centerY" secondItem="7Jg-Zy-YUH" secondAttribute="centerY" id="VEh-Fz-fzR"/>
+                    <constraint firstAttribute="bottom" secondItem="Mwm-uJ-VWu" secondAttribute="bottom" constant="5" id="Y5R-0d-tAI"/>
+                    <constraint firstItem="pj5-ui-PAs" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="z8j-bz-tQq" secondAttribute="trailing" constant="10" id="bWl-3P-hxX"/>
+                    <constraint firstItem="Tuh-Tv-K8K" firstAttribute="leading" secondItem="7Jg-Zy-YUH" secondAttribute="leading" id="pV3-5k-sTc"/>
+                    <constraint firstAttribute="trailing" secondItem="pj5-ui-PAs" secondAttribute="trailing" id="t2d-zT-IOz"/>
+                    <constraint firstAttribute="bottom" secondItem="GSr-aa-vkL" secondAttribute="bottom" constant="5" id="zks-Wz-gOY"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="calltypeRecordImageView" destination="Tuh-Tv-K8K" id="8C2-0l-3L1"/>
+                <outlet property="datetimeRecordLabel" destination="GSr-aa-vkL" id="PBB-ur-EwT"/>
+                <outlet property="fullnameRecordLabel" destination="z8j-bz-tQq" id="e9Y-nA-wmg"/>
+                <outlet property="infoRecordButton" destination="pj5-ui-PAs" id="5C4-XY-3JR"/>
+                <outlet property="phoneRecordLabel" destination="Mwm-uJ-VWu" id="aMO-yj-mmN"/>
+            </connections>
+            <point key="canvasLocation" x="140" y="-24"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="DetailIndicator" width="104" height="110"/>
+        <image name="OutgoingHistorySuccess" width="31" height="43"/>
+    </resources>
+</document>

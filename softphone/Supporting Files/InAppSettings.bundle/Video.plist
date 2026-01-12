@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+			<key>Title</key>
+			<string>Network settings</string>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Title</key>
+			<string>Bitrate WLAN</string>
+			<key>Key</key>
+			<string>videoBitrateWLAN</string>
+			<key>DefaultValue</key>
+			<string>512</string>
+			<key>Titles</key>
+			<array>
+				<string>128 kbps</string>
+				<string>256 kbps</string>
+				<string>384 kbps</string>
+				<string>512 kbps</string>
+				<string>768 kbps</string>
+				<string>1024 kbps</string>
+			</array>
+			<key>Values</key>
+			<array>
+				<string>128</string>
+				<string>256</string>
+				<string>384</string>
+				<string>512</string>
+				<string>768</string>
+				<string>1024</string>
+			</array>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Title</key>
+			<string>Bitrate 3G/4G</string>
+			<key>Key</key>
+			<string>videoBitrate3G</string>
+			<key>DefaultValue</key>
+			<string>384</string>
+			<key>Titles</key>
+			<array>
+				<string>128 kbps</string>
+				<string>256 kbps</string>
+				<string>384 kbps</string>
+				<string>512 kbps</string>
+				<string>768 kbps</string>
+				<string>1024 kbps</string>
+			</array>
+			<key>Values</key>
+			<array>
+				<string>128</string>
+				<string>256</string>
+				<string>384</string>
+				<string>512</string>
+				<string>768</string>
+				<string>1024</string>
+			</array>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+			<key>Title</key>
+			<string>Bitrate adaptation</string>
+			<key>Key</key>
+			<string>videoBitrateDynamic</string>
+			<key>DefaultValue</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+			<key>Title</key>
+			<string>Codec settings</string>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+			<key>Title</key>
+			<string>30 frames per second</string>
+			<key>Key</key>
+			<string>video30Fps</string>
+			<key>DefaultValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+			<key>Title</key>
+			<string>H.264</string>
+			<key>Key</key>
+			<string>videoCodecH264</string>
+			<key>DefaultValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+			<key>Title</key>
+			<string>H.263</string>
+			<key>Key</key>
+			<string>videoCodecH263</string>
+			<key>DefaultValue</key>
+			<true/>
+		</dict>
+	</array>
+	<key>StringsTable</key>
+	<string>Root</string>
+</dict>
+</plist>

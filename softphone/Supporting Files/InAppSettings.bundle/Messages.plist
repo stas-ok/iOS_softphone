@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Title</key>
+	<string>Message Settings</string>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+			<key>Title</key>
+			<string>Music</string>
+			<key>Key</key>
+			<string>MessagesFlagMusic</string>
+			<key>DefaultValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+			<key>Title</key>
+			<string>Vibration</string>
+			<key>Key</key>
+			<string>MessagesFlagVibration</string>
+			<key>DefaultValue</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Title</key>
+			<string>Ringtone</string>
+			<key>Key</key>
+			<string>MessagesRingtone</string>
+			<key>DefaultValue</key>
+			<string>messagetone1</string>
+			<key>Titles</key>
+			<array>
+				<string>Ringtone 1</string>
+				<string>Ringtone 2</string>
+				<string>Ringtone 3</string>
+			</array>
+			<key>Values</key>
+			<array>
+				<string>messagetone1</string>
+				<string>messagetone2</string>
+				<string>messagetone3</string>
+			</array>
+		</dict>
+	</array>
+	<key>StringsTable</key>
+	<string>Root</string>
+</dict>
+</plist>

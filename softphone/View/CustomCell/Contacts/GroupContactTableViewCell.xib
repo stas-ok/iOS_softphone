@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14313.18" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14283.14"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="HelveticaNeue.ttc">
+            <string>HelveticaNeue</string>
+        </array>
+        <array key="HelveticaNeueLights.ttc">
+            <string>HelveticaNeue-Thin</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="Group" rowHeight="28" id="0QO-0R-riF" customClass="GroupContactTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="54"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" tableViewCell="0QO-0R-riF" id="DZc-T9-InZ">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="53.5"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" tag="1001" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Бухгатерия" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K7x-li-E6T">
+                        <rect key="frame" x="37" y="18" width="74" height="18"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue-Thin" family="Helvetica Neue" pointSize="15"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" userInteractionEnabled="NO" tag="1003" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ajh-3W-9Rk">
+                        <rect key="frame" x="15" y="13.5" width="12" height="27"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="12" id="Hb5-a8-4ip"/>
+                            <constraint firstAttribute="height" constant="27" id="dVA-IN-HSZ"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Menlo-Regular" family="Menlo" pointSize="18"/>
+                        <inset key="contentEdgeInsets" minX="0.0" minY="5" maxX="0.0" maxY="0.0"/>
+                        <state key="normal" image="GroupExpanded">
+                            <color key="titleColor" red="0.26274509800000001" green="0.26274509800000001" blue="0.26274509800000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        </state>
+                        <state key="selected" image="GroupColapsed"/>
+                    </button>
+                    <button opaque="NO" tag="1002" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="D3s-L3-iNb">
+                        <rect key="frame" x="305" y="14" width="70" height="26"/>
+                        <constraints>
+                            <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="70" id="NNj-4t-BV8"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="12"/>
+                        <inset key="titleEdgeInsets" minX="2" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        <state key="normal" title="9545">
+                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <color key="titleShadowColor" red="0.5" green="0.5" blue="0.5" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        </state>
+                    </button>
+                    <button opaque="NO" contentMode="scaleAspectFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hEp-pb-XOq">
+                        <rect key="frame" x="289" y="19" width="16" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="16" id="8dV-WF-qQx"/>
+                            <constraint firstAttribute="width" constant="16" id="YpZ-PU-zCB"/>
+                        </constraints>
+                        <state key="normal" backgroundImage="GroupNumber"/>
+                    </button>
+                </subviews>
+                <color key="backgroundColor" red="0.3803921569" green="0.4039215686" blue="0.44705882349999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                <constraints>
+                    <constraint firstItem="K7x-li-E6T" firstAttribute="leading" secondItem="Ajh-3W-9Rk" secondAttribute="trailing" constant="10" id="0zV-7q-dwp"/>
+                    <constraint firstItem="Ajh-3W-9Rk" firstAttribute="leading" secondItem="DZc-T9-InZ" secondAttribute="leading" constant="15" id="4tR-ye-SMJ"/>
+                    <constraint firstItem="D3s-L3-iNb" firstAttribute="leading" secondItem="hEp-pb-XOq" secondAttribute="trailing" id="IQz-TC-Fd2"/>
+                    <constraint firstItem="hEp-pb-XOq" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="K7x-li-E6T" secondAttribute="trailing" constant="10" id="cSG-Sf-i5t"/>
+                    <constraint firstItem="Ajh-3W-9Rk" firstAttribute="centerY" secondItem="DZc-T9-InZ" secondAttribute="centerY" id="lxk-iJ-Lit"/>
+                    <constraint firstItem="hEp-pb-XOq" firstAttribute="centerY" secondItem="DZc-T9-InZ" secondAttribute="centerY" id="nyf-K0-WUp"/>
+                    <constraint firstItem="D3s-L3-iNb" firstAttribute="centerY" secondItem="DZc-T9-InZ" secondAttribute="centerY" id="pzt-Gs-Xpu"/>
+                    <constraint firstItem="K7x-li-E6T" firstAttribute="centerY" secondItem="DZc-T9-InZ" secondAttribute="centerY" id="rqD-8V-JvV"/>
+                    <constraint firstAttribute="trailing" secondItem="D3s-L3-iNb" secondAttribute="trailing" id="uQr-fk-5Xb"/>
+                </constraints>
+            </tableViewCellContentView>
+            <inset key="separatorInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+            <connections>
+                <outlet property="disclosureButton" destination="Ajh-3W-9Rk" id="NCU-GY-LVo"/>
+                <outlet property="fullnameLabel" destination="K7x-li-E6T" id="ETk-h5-xJp"/>
+                <outlet property="groupCallButton" destination="hEp-pb-XOq" id="pbU-yZ-NRt"/>
+                <outlet property="phoneButton" destination="D3s-L3-iNb" id="WDA-qg-0MP"/>
+            </connections>
+            <point key="canvasLocation" x="132" y="122.33883058470765"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="GroupColapsed" width="7" height="12"/>
+        <image name="GroupExpanded" width="12" height="7"/>
+        <image name="GroupNumber" width="9" height="9"/>
+    </resources>
+</document>

@@ -1,0 +1,16 @@
+{
+        "result": "0",
+        "resultMessage": "Операция выполнена успешно",
+        "userDisplayName":"ss",
+        "config":{
+                "isUserAdmin": true,
+                "serviceType":"0",
+                "endDate":"2018-09-30T14:45:30",
+                "lastVersion":"1.1.1",
+                "configReloadInterval":"50000",
+                "hasAdminLock": "false",
+                "hasBalanceLock":"false",
+                "user":{"uuid":"996CF932-CAF4-438A-A3E8-DB8ACA8227C2"},
+                "isVideo": true
+        }
+}

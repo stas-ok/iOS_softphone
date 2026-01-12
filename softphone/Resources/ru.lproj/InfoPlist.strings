@@ -1,0 +1,18 @@
+/* 
+  InfoPlist.strings
+  softphone
+
+  Created by Stas Okunskiy on 26.07.2018.
+  Copyright © 2018 Firma «Svetets LTD». All rights reserved.
+*/
+
+
+"CFBundleDisplayName" = "РТ Телефон";
+"CFBundleName" = "РТ Телефон";
+
+/* Svetets add */
+"NSCameraUsageDescription" = "Используется для совершения видео вызовов. Можно будет изменить в настройках.";
+"NSContactsUsageDescription" = "Доступ нужен для совершения вызовов через приложение на контакты Вашего устройства и отображения информации в журнале вызовов устройства.";
+"NSMicrophoneUsageDescription" = "Используется для совершения аудио и видео вызовов. Можно будет изменить в настройках.";
+"NSPhotoLibraryUsageDescription" = "Используется для установки аватар. Можно будет изменить в настройках.";
+

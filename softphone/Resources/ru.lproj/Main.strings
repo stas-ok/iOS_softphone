@@ -1,0 +1,303 @@
+
+/* Class = "UILabel"; text = "Для просмотра информации о статусах других Пользователей перейдите на страницу контакта Пользователя и включите опцию \"Смотреть статус\""; ObjectID = "0Pc-7w-fHI"; */
+"0Pc-7w-fHI.text" = "Для просмотра информации о статусах других Пользователей перейдите на страницу контакта Пользователя и включите опцию \"Смотреть статус\"";
+
+/* Class = "UILabel"; text = "Сафронов Мстислав Валерьевич"; ObjectID = "0re-bS-FHv"; */
+"0re-bS-FHv.text" = "Сафронов Мстислав Валерьевич";
+
+/* Class = "UIButton"; normalTitle = "#"; ObjectID = "2cY-VR-tOE"; */
+"2cY-VR-tOE.normalTitle" = "#";
+
+/* Class = "UIButton"; normalTitle = "1"; ObjectID = "3vv-C9-93F"; */
+"3vv-C9-93F.normalTitle" = "1";
+
+/* Class = "UILabel"; text = "sip:kuznetcov@ats.rt.ru"; ObjectID = "5As-wP-1zZ"; */
+"5As-wP-1zZ.text" = "sip:kuznetcov@ats.rt.ru";
+
+/* Class = "UILabel"; text = "Сегодня, 23:21 (23 мин.)"; ObjectID = "5sX-pV-mIY"; */
+"5sX-pV-mIY.text" = "Сегодня, 23:21 (23 мин.)";
+
+/* Class = "UITabBarItem"; title = "Настройки"; ObjectID = "5uR-C3-Vx8"; */
+"5uR-C3-Vx8.title" = "Настройки";
+
+/* Class = "UITabBarItem"; title = "Клавиши"; ObjectID = "6DJ-ly-iat"; */
+"6DJ-ly-iat.title" = "Клавиши";
+
+/* Class = "UIButton"; normalTitle = "4"; ObjectID = "6HO-os-ve3"; */
+"6HO-os-ve3.normalTitle" = "4";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "6bP-y8-ZB7"; */
+"6bP-y8-ZB7.text" = "Title";
+
+/* Class = "UILabel"; text = "8(345)224-6567"; ObjectID = "6dv-xW-ez2"; */
+"6dv-xW-ez2.text" = "8(345)224-6567";
+
+/* Class = "UIButton"; normalTitle = "7"; ObjectID = "7ED-EW-Yhg"; */
+"7ED-EW-Yhg.normalTitle" = "7";
+
+/* Class = "UITabBarItem"; title = "Журнал"; ObjectID = "7Hf-Pf-P4p"; */
+"7Hf-Pf-P4p.title" = "Журнал";
+
+/* Class = "UIButton"; normalTitle = "6"; ObjectID = "7RB-kt-Ed4"; */
+"7RB-kt-Ed4.normalTitle" = "6";
+
+/* Class = "UILabel"; text = "Мобильный"; ObjectID = "7k2-eP-nlt"; */
+"7k2-eP-nlt.text" = "Мобильный";
+
+/* Class = "UIButton"; normalTitle = "   Видеовызов"; ObjectID = "8X3-Jh-u7E"; */
+"8X3-Jh-u7E.normalTitle" = "   Видеовызов";
+
+/* Class = "UILabel"; text = "Soft phone"; ObjectID = "9VM-kb-UJm"; */
+"9VM-kb-UJm.text" = "Soft phone";
+
+/* Class = "UILabel"; text = "Сохранить как новый"; ObjectID = "9uC-iv-YkU"; */
+"9uC-iv-YkU.text" = "Сохранить как новый";
+
+/* Class = "UILabel"; text = "17 мин."; ObjectID = "9vG-Ba-R7G"; */
+"9vG-Ba-R7G.text" = "17 мин.";
+
+/* Class = "UIButton"; normalTitle = "3"; ObjectID = "A0n-wo-gaK"; */
+"A0n-wo-gaK.normalTitle" = "3";
+
+/* Class = "UILabel"; text = "Сафронов Мстислав Валерьевич"; ObjectID = "AOK-EC-MbI"; */
+"AOK-EC-MbI.text" = "Сафронов Мстислав Валерьевич";
+
+/* Class = "UIButton"; normalTitle = "Отбой"; ObjectID = "ASq-dI-4mN"; */
+"ASq-dI-4mN.normalTitle" = "Отбой";
+
+/* Class = "UIButton"; normalTitle = "Перейти в настройки "; ObjectID = "D9z-9H-AIG"; */
+"D9z-9H-AIG.normalTitle" = "Перейти в настройки ";
+
+/* Class = "UIButton"; normalTitle = "Вернуться к разговору"; ObjectID = "DJl-vd-Upq"; */
+"DJl-vd-Upq.normalTitle" = "Вернуться к разговору";
+
+/* Class = "UILabel"; text = "Мой статус"; ObjectID = "EAz-lA-NmG"; */
+"EAz-lA-NmG.text" = "Мой статус";
+
+/* Class = "UILabel"; text = "Отправить сообщение"; ObjectID = "EGW-6m-yGl"; */
+"EGW-6m-yGl.text" = "Отправить сообщение";
+
+/* Class = "UIButton"; normalTitle = "8"; ObjectID = "EnJ-n5-M1L"; */
+"EnJ-n5-M1L.normalTitle" = "8";
+
+/* Class = "UILabel"; text = "Message"; ObjectID = "F6G-RK-6Uq"; */
+"F6G-RK-6Uq.text" = "Message";
+
+/* Class = "UIButton"; normalTitle = "Отбой"; ObjectID = "FHk-6X-2BP"; */
+"FHk-6X-2BP.normalTitle" = "Отбой";
+
+/* Class = "UILabel"; text = "Сафронов Мстислав Валерьевич"; ObjectID = "FPm-WO-Q0x"; */
+"FPm-WO-Q0x.text" = "Сафронов Мстислав Валерьевич";
+
+/* Class = "UIButton"; normalTitle = "9"; ObjectID = "FmW-hF-gjs"; */
+"FmW-hF-gjs.normalTitle" = "9";
+
+/* Class = "UINavigationItem"; title = "Журнал"; ObjectID = "GBe-xX-QNs"; */
+"GBe-xX-QNs.title" = "Журнал";
+
+/* Class = "UINavigationItem"; title = "Клавиши"; ObjectID = "GMV-Gw-ysj"; */
+"GMV-Gw-ysj.title" = "Клавиши";
+
+/* Class = "UIButton"; normalTitle = "#"; ObjectID = "GXd-hd-ohf"; */
+"GXd-hd-ohf.normalTitle" = "#";
+
+/* Class = "UIButton"; normalTitle = "7"; ObjectID = "HLe-ge-Vy6"; */
+"HLe-ge-Vy6.normalTitle" = "7";
+
+/* Class = "UILabel"; text = "Избранный контакт"; ObjectID = "JUY-rT-dLq"; */
+"JUY-rT-dLq.text" = "Избранный контакт";
+
+/* Class = "UILabel"; text = "Сотрудники > Бухгалтерия"; ObjectID = "L1G-kX-W8s"; */
+"L1G-kX-W8s.text" = "Сотрудники > Бухгалтерия";
+
+/* Class = "UILabel"; text = "Бухгатерия"; ObjectID = "M1I-yX-wVJ"; */
+"M1I-yX-wVJ.text" = "Бухгатерия";
+
+/* Class = "UIButton"; normalTitle = "9545"; ObjectID = "MG8-pu-ZcK"; */
+"MG8-pu-ZcK.normalTitle" = "9545";
+
+/* Class = "UILabel"; text = "+7 (912) 284-42-28"; ObjectID = "NsW-zW-6aj"; */
+"NsW-zW-6aj.text" = "+7 (912) 284-42-28";
+
+/* Class = "UIButton"; normalTitle = "0"; ObjectID = "O0h-Dm-hoz"; */
+"O0h-Dm-hoz.normalTitle" = "0";
+
+/* Class = "UITextView"; text = "Logs"; ObjectID = "O2h-ma-8bL"; */
+"O2h-ma-8bL.text" = "Logs";
+
+/* Class = "UILabel"; text = "Онлайн"; ObjectID = "OM5-Wj-PPT"; */
+"OM5-Wj-PPT.text" = "Онлайн";
+
+/* Class = "UIButton"; normalTitle = "Launch voip"; ObjectID = "OU9-bD-EgJ"; */
+"OU9-bD-EgJ.normalTitle" = "Launch voip";
+
+/* Class = "UILabel"; text = "Копировать в телефон"; ObjectID = "PYf-yK-glp"; */
+"PYf-yK-glp.text" = "Копировать в телефон";
+
+/* Class = "UINavigationItem"; title = "Контакты"; ObjectID = "PrG-8r-HOX"; */
+"PrG-8r-HOX.title" = "Контакты";
+
+/* Class = "UILabel"; text = "11:29"; ObjectID = "Pyz-lp-bXf"; */
+"Pyz-lp-bXf.text" = "11:29";
+
+/* Class = "UIButton"; normalTitle = "Test sound"; ObjectID = "Q7h-NB-C3P"; */
+"Q7h-NB-C3P.normalTitle" = "Test sound";
+
+/* Class = "UILabel"; text = "+7 (343) 343-34-34 (домашний)"; ObjectID = "Q91-oG-USi"; */
+"Q91-oG-USi.text" = "+7 (343) 343-34-34 (домашний)";
+
+/* Class = "UIButton"; normalTitle = "3"; ObjectID = "QDK-S1-dO6"; */
+"QDK-S1-dO6.normalTitle" = "3";
+
+/* Class = "UIBarButtonItem"; title = "Все контакты"; ObjectID = "QDc-a7-Ujn"; */
+"QDc-a7-Ujn.title" = "Все контакты";
+
+/* Class = "UILabel"; text = "+7 (343) 343-34-34 (домашний)"; ObjectID = "R0v-wz-Zi1"; */
+"R0v-wz-Zi1.text" = "+7 (343) 343-34-34 (домашний)";
+
+/* Class = "UILabel"; text = "sip-номер"; ObjectID = "REa-FP-TMk"; */
+"REa-FP-TMk.text" = "sip-номер";
+
+/* Class = "UILabel"; text = "Subtitle"; ObjectID = "RaN-cd-Wkq"; */
+"RaN-cd-Wkq.text" = "Subtitle";
+
+/* Class = "UILabel"; text = "Прутиков Николай"; ObjectID = "SUY-bB-Hgw"; */
+"SUY-bB-Hgw.text" = "Прутиков Николай";
+
+/* Class = "UIButton"; normalTitle = "2"; ObjectID = "T6z-zg-Csx"; */
+"T6z-zg-Csx.normalTitle" = "2";
+
+/* Class = "UILabel"; text = "1:59"; ObjectID = "TQz-1c-RpN"; */
+"TQz-1c-RpN.text" = "1:59";
+
+/* Class = "UIButton"; normalTitle = "5"; ObjectID = "TVA-gb-jgM"; */
+"TVA-gb-jgM.normalTitle" = "5";
+
+/* Class = "UITextField"; placeholder = "Наберите номер"; ObjectID = "UJA-3Z-TJd"; */
+"UJA-3Z-TJd.placeholder" = "Наберите номер";
+
+/* Class = "UILabel"; text = "Разговор"; ObjectID = "UXB-wU-egh"; */
+"UXB-wU-egh.text" = "Разговор";
+
+/* Class = "UILabel"; text = "Group"; ObjectID = "UaR-no-8zK"; */
+"UaR-no-8zK.text" = "Group";
+
+/* Class = "UIButton"; normalTitle = "0"; ObjectID = "Xpc-7Y-2Ht"; */
+"Xpc-7Y-2Ht.normalTitle" = "0";
+
+/* Class = "UILabel"; text = "Прутиков Николай"; ObjectID = "YkE-yQ-MoY"; */
+"YkE-yQ-MoY.text" = "Прутиков Николай";
+
+/* Class = "UIButton"; normalTitle = "*"; ObjectID = "YmJ-dP-YBk"; */
+"YmJ-dP-YBk.normalTitle" = "*";
+
+/* Class = "UISegmentedControl"; aaq-DM-w2m.segmentTitles[0] = "Все"; ObjectID = "aaq-DM-w2m"; */
+"aaq-DM-w2m.segmentTitles[0]" = "Все";
+
+/* Class = "UISegmentedControl"; aaq-DM-w2m.segmentTitles[1] = "Вход."; ObjectID = "aaq-DM-w2m"; */
+"aaq-DM-w2m.segmentTitles[1]" = "Вход.";
+
+/* Class = "UISegmentedControl"; aaq-DM-w2m.segmentTitles[2] = "Исход."; ObjectID = "aaq-DM-w2m"; */
+"aaq-DM-w2m.segmentTitles[2]" = "Исход.";
+
+/* Class = "UISegmentedControl"; aaq-DM-w2m.segmentTitles[3] = "Пропущ."; ObjectID = "aaq-DM-w2m"; */
+"aaq-DM-w2m.segmentTitles[3]" = "Пропущ.";
+
+/* Class = "UIButton"; normalTitle = "4"; ObjectID = "amB-KS-yLn"; */
+"amB-KS-yLn.normalTitle" = "4";
+
+/* Class = "UIButton"; normalTitle = "5"; ObjectID = "bCy-2h-kC7"; */
+"bCy-2h-kC7.normalTitle" = "5";
+
+/* Class = "UIButton"; normalTitle = "   Позвонить"; ObjectID = "bqw-Wm-UAg"; */
+"bqw-Wm-UAg.normalTitle" = "   Позвонить";
+
+/* Class = "UILabel"; text = "Свободен"; ObjectID = "cLd-4g-5Fv"; */
+"cLd-4g-5Fv.text" = "Свободен";
+
+/* Class = "UIButton"; normalTitle = "8"; ObjectID = "chJ-x7-AV8"; */
+"chJ-x7-AV8.normalTitle" = "8";
+
+/* Class = "UILabel"; text = "0:00"; ObjectID = "daL-on-gKp"; */
+"daL-on-gKp.text" = "0:00";
+
+/* Class = "UILabel"; text = "История"; ObjectID = "dxf-kg-HXI"; */
+"dxf-kg-HXI.text" = "История";
+
+/* Class = "UILabel"; text = "8(912)284-24-48"; ObjectID = "elI-ru-99H"; */
+"elI-ru-99H.text" = "8(912)284-24-48";
+
+/* Class = "UILabel"; text = "Account"; ObjectID = "fY4-cp-c1j"; */
+"fY4-cp-c1j.text" = "Account";
+
+/* Class = "UILabel"; text = "+"; ObjectID = "fgH-B9-kjm"; */
+"fgH-B9-kjm.text" = "+";
+
+/* Class = "UIButton"; normalTitle = "2"; ObjectID = "fra-iq-if6"; */
+"fra-iq-if6.normalTitle" = "2";
+
+/* Class = "UILabel"; text = "Внутренний"; ObjectID = "gfB-8k-RTQ"; */
+"gfB-8k-RTQ.text" = "Внутренний";
+
+/* Class = "UILabel"; text = "Смирнов Константин Константинович"; ObjectID = "gxC-uT-H3M"; */
+"gxC-uT-H3M.text" = "Смирнов Константин Константинович";
+
+/* Class = "UILabel"; text = "Subtitle"; ObjectID = "hAm-KS-3SP"; */
+"hAm-KS-3SP.text" = "Subtitle";
+
+/* Class = "UILabel"; text = "Добавить к существующему"; ObjectID = "i9k-st-l0i"; */
+"i9k-st-l0i.text" = "Добавить к существующему";
+
+/* Class = "UILabel"; text = "Входящий вызов"; ObjectID = "iVf-Fm-lui"; */
+"iVf-Fm-lui.text" = "Входящий вызов";
+
+/* Class = "UIButton"; normalTitle = "9545"; ObjectID = "lQX-N3-hrz"; */
+"lQX-N3-hrz.normalTitle" = "9545";
+
+/* Class = "UILabel"; text = "Смирнов Константин Константинович"; ObjectID = "meX-bg-day"; */
+"meX-bg-day.text" = "Смирнов Константин Константинович";
+
+/* Class = "UISegmentedControl"; p9e-X5-Bpk.segmentTitles[0] = "АТС"; ObjectID = "p9e-X5-Bpk"; */
+"p9e-X5-Bpk.segmentTitles[0]" = "АТС";
+
+/* Class = "UISegmentedControl"; p9e-X5-Bpk.segmentTitles[1] = "Мобильный"; ObjectID = "p9e-X5-Bpk"; */
+"p9e-X5-Bpk.segmentTitles[1]" = "Мобильный";
+
+/* Class = "UISegmentedControl"; p9e-X5-Bpk.segmentTitles[2] = "Онлайн"; ObjectID = "p9e-X5-Bpk"; */
+"p9e-X5-Bpk.segmentTitles[2]" = "Онлайн";
+
+/* Class = "UISegmentedControl"; p9e-X5-Bpk.segmentTitles[3] = "★"; ObjectID = "p9e-X5-Bpk"; */
+"p9e-X5-Bpk.segmentTitles[3]" = "★";
+
+/* Class = "UIButton"; normalTitle = "9"; ObjectID = "pKZ-UM-YkM"; */
+"pKZ-UM-YkM.normalTitle" = "9";
+
+/* Class = "UIButton"; normalTitle = "1"; ObjectID = "pTE-UZ-iT0"; */
+"pTE-UZ-iT0.normalTitle" = "1";
+
+/* Class = "UIButton"; normalTitle = "6"; ObjectID = "pZp-Vi-HTr"; */
+"pZp-Vi-HTr.normalTitle" = "6";
+
+/* Class = "UISearchBar"; placeholder = "Имя контакта или группы, номер"; ObjectID = "qVJ-ZD-vSg"; */
+"qVJ-ZD-vSg.placeholder" = "Имя контакта или группы, номер";
+
+/* Class = "UIButton"; normalTitle = "*"; ObjectID = "qqd-k4-roi"; */
+"qqd-k4-roi.normalTitle" = "*";
+
+/* Class = "UILabel"; text = "Добавить номер"; ObjectID = "sb7-Gi-jCF"; */
+"sb7-Gi-jCF.text" = "Добавить номер";
+
+/* Class = "UIButton"; normalTitle = "Скрыть"; ObjectID = "shj-IW-Gnr"; */
+"shj-IW-Gnr.normalTitle" = "Скрыть";
+
+/* Class = "UIViewController"; title = "Клавиши"; ObjectID = "xEx-ql-Lmc"; */
+"xEx-ql-Lmc.title" = "Клавиши";
+
+/* Class = "UILabel"; text = "Cмотреть статус"; ObjectID = "xVB-i6-Wcs"; */
+"xVB-i6-Wcs.text" = "Cмотреть статус";
+
+/* Class = "UILabel"; text = "Не беспокоить"; ObjectID = "zDL-6Z-4K8"; */
+"zDL-6Z-4K8.text" = "Не беспокоить";
+
+/* Class = "UILabel"; text = "Видеовызов недоступен"; ObjectID = "zTF-c5-oUb"; */
+"zTF-c5-oUb.text" = "Видеовызов недоступен";

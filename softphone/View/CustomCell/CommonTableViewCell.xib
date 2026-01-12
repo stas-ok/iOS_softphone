@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="15702" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15704"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="HelveticaNeue.ttc">
+            <string>HelveticaNeue</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="CommonTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="54"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="54"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Транспортный протокол" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="14" adjustsFontForContentSizeCategory="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Wsk-tN-IQe">
+                        <rect key="frame" x="20" y="6" width="284" height="17.5"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="15"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="disclosureWhiteRight20px" translatesAutoresizingMaskIntoConstraints="NO" id="dY6-Xg-xtA">
+                        <rect key="frame" x="265" y="17" width="20" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="20" id="Ica-Mj-LZK"/>
+                            <constraint firstAttribute="height" constant="20" id="sAa-pJ-4t9"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="UDP" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jye-Kt-9GP">
+                        <rect key="frame" x="20" y="28" width="284" height="19"/>
+                        <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="16"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="jye-Kt-9GP" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" symbolic="YES" id="0lS-ym-ILM"/>
+                    <constraint firstItem="dY6-Xg-xtA" firstAttribute="leading" secondItem="Wsk-tN-IQe" secondAttribute="trailing" constant="-39" id="Eq9-NR-QRs"/>
+                    <constraint firstItem="Wsk-tN-IQe" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" symbolic="YES" id="M5t-Xk-ZjH"/>
+                    <constraint firstItem="dY6-Xg-xtA" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="Pfv-Y3-xNv"/>
+                    <constraint firstAttribute="bottom" secondItem="jye-Kt-9GP" secondAttribute="bottom" constant="7" id="XPi-Om-980"/>
+                    <constraint firstItem="Wsk-tN-IQe" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" symbolic="YES" id="XQ2-O5-ZMS"/>
+                    <constraint firstItem="jye-Kt-9GP" firstAttribute="top" relation="greaterThanOrEqual" secondItem="Wsk-tN-IQe" secondAttribute="bottom" id="XcE-k5-ofg"/>
+                    <constraint firstItem="Wsk-tN-IQe" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="6" id="ab6-Bk-TnL"/>
+                    <constraint firstAttribute="trailingMargin" secondItem="dY6-Xg-xtA" secondAttribute="trailing" constant="20" id="mV7-im-U43"/>
+                    <constraint firstItem="dY6-Xg-xtA" firstAttribute="leading" secondItem="jye-Kt-9GP" secondAttribute="trailing" constant="-39" id="wJW-v4-ZzG"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="detailLabel" destination="jye-Kt-9GP" id="gCU-k6-Uha"/>
+                <outlet property="disclosureImageView" destination="dY6-Xg-xtA" id="cUa-Kt-L8L"/>
+                <outlet property="titleLabel" destination="Wsk-tN-IQe" id="9km-6k-cgz"/>
+            </connections>
+            <point key="canvasLocation" x="137.59999999999999" y="154.72263868065968"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="disclosureWhiteRight20px" width="20" height="20"/>
+    </resources>
+</document>
